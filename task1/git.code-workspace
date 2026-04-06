@@ -1,0 +1,17 @@
+{
+    "folders": [
+		{
+			"path": "../../nodejs"
+		},
+		{
+			"path": "../../Drop"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../nodejs/raju"
+		}
+	],
+    "settings": {}
+}
